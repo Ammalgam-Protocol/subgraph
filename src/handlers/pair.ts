@@ -232,7 +232,6 @@ indexer.onEvent({ contract: 'AmmalgamPair', event: 'Liquidate' }, async ({ event
     recipient_id: recipientId,
     actualRepaidXAssets: event.params.actualRepaidXAssets,
     actualRepaidYAssets: event.params.actualRepaidYAssets,
-    liquidationType: event.params.liquidationType,
     kind,
     repaidDebtLAssets: pending.repaid[0],
     repaidDebtXAssets: pending.repaid[1],

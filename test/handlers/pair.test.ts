@@ -194,7 +194,6 @@ describe('pair handlers', () => {
     expect(liq.kind).toBe('SATURATION')
     expect(liq.actualRepaidXAssets).toBe(45n)
     expect(liq.actualRepaidYAssets).toBe(55n)
-    expect(liq.liquidationType).toBe(1n)
 
     const pool = await indexer.Pool.getOrThrow(POOL_ID)
     expect(pool.liquidateCount).toBe(1)

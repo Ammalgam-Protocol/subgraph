@@ -272,7 +272,6 @@ describe('Liquidate handler', () => {
       liquidator_id: EOA_ID,
       liquidatorContract: BOT,
       recipient_id: POOL_ID,
-      liquidationType: 0n,
       kind: 'HARD',
       actualRepaidXAssets: 8722020560n,
       actualRepaidYAssets: 34589249025893781n,
@@ -310,7 +309,6 @@ describe('Liquidate handler', () => {
     const liq = await indexer.Liquidate.getOrThrow(getEventId(CHAIN, HASH, 2))
     expect(liq).toMatchObject({
       kind: 'SATURATION',
-      liquidationType: 1n,
       repaidDebtLAssets: 0n,
       repaidDebtXAssets: 0n,
       repaidDebtYAssets: 0n,
